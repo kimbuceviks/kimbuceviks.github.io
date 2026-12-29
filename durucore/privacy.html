@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Duru Core — Privacy Policy / Gizlilik Politikası</title>
+  <style>
+    :root {
+      --bg: #f1efea;
+      --card: #ffffff;
+      --text: #1a1917;
+      --muted: #5a5751;
+      --accent: #2e6f8e;
+      --border: #e2dfd7;
+    }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 36px 20px 64px;
+    }
+    header {
+      margin-bottom: 28px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 18px;
+    }
+    h1 { margin: 0 0 6px; font-size: 1.8rem; }
+    h2 { margin-top: 28px; font-size: 1.25rem; color: var(--accent); }
+    .meta { color: var(--muted); font-size: 0.92rem; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px 26px;
+      margin-bottom: 24px;
+    }
+    .badge {
+      display: inline-block;
+      background: #e7f1f6;
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 0.82rem;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Duru Core — Privacy Policy / Gizlilik Politikası</h1>
+      <div class="meta">
+        Applies to: <strong>Duru Launcher</strong> (<code>com.durucore.launcher</code>) &amp;
+        <strong>Duru InfoFeed</strong> (<code>com.durucore.companion.infofeed</code>)<br />
+        Effective Date / Yürürlük Tarihi: 2026-12-29 · Developer: Duru Core
+      </div>
+    </header>
+
+    <section class="card" id="en">
+      <span class="badge">English</span>
+      <h2>1. Overview</h2>
+      <p>
+        Duru Core builds privacy-first Android utilities. We do <strong>not</strong> collect, sell, rent,
+        or share your personal data. We do not use advertising SDKs, analytics trackers, crash-reporting
+        telemetry servers, or user accounts.
+      </p>
+
+      <h2>2. Duru Launcher (<code>com.durucore.launcher</code>) — Zero-Internet Architecture</h2>
+      <ul>
+        <li><strong>No Internet Permission:</strong> Duru Launcher does not request or hold the <code>android.permission.INTERNET</code> or <code>ACCESS_NETWORK_STATE</code> permission. It cannot transmit data off your device.</li>
+        <li><strong>100% On-Device Storage:</strong> Your home layout, widgets, notes, checklists, custom gestures, and preferences are stored exclusively on your device.</li>
+        <li><strong>Optional Permissions (User-Initiated Only):</strong>
+          <ul>
+            <li><em>Contacts / Calendar:</em> Used only on-device for local universal search and the local agenda widget when you grant access.</li>
+            <li><em>Overlay (Display over other apps) &amp; Foreground Service:</em> Used only to render the optional Edge Gesture handle and quick overlay panel.</li>
+            <li><em>Notification Access (Optional):</em> Used only on-device to display unread app badge counts and control local media playback. Notification text/PII is never stored or transmitted.</li>
+            <li><em>Usage Access (Optional):</em> Used only on-device to display your daily screen-time card.</li>
+            <li><em>Biometrics / Device Credential (Optional):</em> Used only by Android's system prompt to unlock your local Hidden Vault.</li>
+          </ul>
+        </li>
+        <li><strong>Local Backups:</strong> If you export a backup via Android's Storage Access Framework (SAF), the JSON file is saved strictly to the location you choose.</li>
+      </ul>
+
+      <h2>3. Duru InfoFeed (<code>com.durucore.companion.infofeed</code>) — Transparent Companion</h2>
+      <ul>
+        <li><strong>Purpose:</strong> Duru InfoFeed is an optional companion app that fetches public live widget data (such as weather via Open-Meteo, exchange rates, user-selected RSS news feeds, or sports scores) over HTTPS and delivers it locally to Duru Launcher via cryptographically verified on-device IPC (SuiteBus).</li>
+        <li><strong>Strict Allowlist &amp; Transparency Log:</strong> Network requests are made only for feeds you explicitly enable. Every outbound request is visible in the in-app Transparency Log and can be paused at any time.</li>
+        <li><strong>No Tracking or Accounts:</strong> Duru InfoFeed does not collect personal identifiers, analytics, or advertising IDs, and does not send data to Duru Core servers (we operate no backend servers).</li>
+        <li><strong>Optional Credentials:</strong> If you configure an optional IMAP email digest, credentials are encrypted locally using Android Keystore and never leave your device except to authenticate directly with your chosen mail server over TLS.</li>
+      </ul>
+
+      <h2>4. Children's Privacy</h2>
+      <p>Our apps do not knowingly collect any personal information from anyone, including children under 13.</p>
+
+      <h2>5. Contact</h2>
+      <p>If you have any questions about this Privacy Policy, please contact the developer via the support email listed on our Google Play store page.</p>
+    </section>
+
+    <section class="card" id="tr">
+      <span class="badge">Türkçe</span>
+      <h2>1. Genel Bakış</h2>
+      <p>
+        Duru Core, gizlilik odaklı Android araçları geliştirir. Kişisel verilerinizi <strong>toplamıyoruz</strong>,
+        satmıyoruz, kiralamıyoruz veya üçüncü taraflarla paylaşmıyoruz. Uygulamalarımızda reklam SDK'sı,
+        analitik takip aracı, telemetri sunucusu veya zorunlu kullanıcı hesabı bulunmaz.
+      </p>
+
+      <h2>2. Duru Launcher (<code>com.durucore.launcher</code>) — Sıfır İnternet Mimarisi</h2>
+      <ul>
+        <li><strong>İnternet İzni Yoktur:</strong> Duru Launcher, <code>INTERNET</code> veya <code>ACCESS_NETWORK_STATE</code> izni talep etmez ve cihaz dışına veri gönderemez.</li>
+        <li><strong>%100 Cihaz İçi Depolama:</strong> Ana ekran düzeniniz, widget'larınız, notlarınız, özel çizimleriniz ve ayarlarınız yalnızca cihazınızda saklanır.</li>
+        <li><strong>İsteğe Bağlı İzinler:</strong> Rehber, Takvim, Diğer Uygulamaların Üzerinde Gösterme (Kenar Çarkı), Bildirim Erişimi (sadece okunmamış rozet sayısı ve yerel medya kontrolü — bildirim metni kaydedilmez), Kullanım Erişimi (ekran süresi kartı) ve Biyometri (Gizli Kasa) yalnızca siz etkinleştirdiğinizde ve tamamen cihaz içinde çalışır.</li>
+        <li><strong>Yerel Yedekleme:</strong> Yedek dışa aktardığınızda JSON dosyası yalnızca cihazınızda seçtiğiniz konuma kaydedilir.</li>
+      </ul>
+
+      <h2>3. Duru InfoFeed (<code>com.durucore.companion.infofeed</code>) — Şeffaf Eşlikçi Modül</h2>
+      <ul>
+        <li><strong>Amaç:</strong> Duru InfoFeed, yalnızca sizin açtığınız canlı widget akışlarını (Open-Meteo hava durumu, döviz kurları, seçtiğiniz RSS haber kaynakları, spor skorları vb.) HTTPS üzerinden çeker ve cihaz içinde imzalı yerel IPC (SuiteBus) ile Duru Launcher'a aktarır.</li>
+        <li><strong>Şeffaflık Günlüğü:</strong> Yapılan her ağ isteği uygulama içindeki Şeffaflık Günlüğü'nde şeffaf biçimde görünür ve tek dokunuşla duraklatılabilir.</li>
+        <li><strong>Sunucu ve Takip Yoktur:</strong> Duru Core'a ait hiçbir arka plan sunucusu bulunmaz; reklam kimliği veya analitik verisi toplanmaz.</li>
+      </ul>
+
+      <h2>4. İletişim</h2>
+      <p>Gizlilik politikamızla ilgili sorularınız için Google Play mağaza sayfamızdaki geliştirici iletişim e-posta adresinden bize ulaşabilirsiniz.</p>
+    </section>
+  </main>
+</body>
+</html>
